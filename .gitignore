@@ -1,19 +1,19 @@
-```
-# Build artifacts
-_build/
-*.mq5
-*.mqh
-
-# Logs and temp files
+# Compiled and generated artifacts
+*.ex5
+*.buildlog
 *.log
 *.tmp
+__pycache__/
+*.py[cod]
 
-# Environment
+# Local environment and credentials
 .env
-.env.local
+.env.*
 *.env.*
+!.env.example
+*.pem
+*.key
 
 # Editors
 .vscode/
 .idea/
-```

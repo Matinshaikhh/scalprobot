@@ -1,9 +1,13 @@
 # Scalping Robot Pro — MQL5 Expert Advisor
 
+[Installation](docs/INSTALLATION.md) · [Developer guide](docs/DEVELOPER.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
+A research and development codebase for modular automated trading on MetaTrader 5. The verification results below are historical project-reported results, not independent certification or evidence of profitability.
+
 A modular, SOLID MetaTrader 5 scalping robot. 212 files, ~47,900 lines, 19 interfaces,
 one ordered decision pipeline.
 
-**Status: production release.** Compiles with zero errors and zero warnings across all 17
+**Documented milestone: production release.** Compiles with zero errors and zero warnings across all 17
 targets, passes 74 runtime assertions, and has been verified end to end against a live
 terminal — backtested on two instruments and run through a 1,176-pass genetic optimisation
 with no runtime faults.
@@ -170,3 +174,8 @@ own instrument before trading it.
 
 Trading involves substantial risk of loss. No amount of testing removes it. Validate any
 configuration on a demo account before committing real capital.
+
+
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for reproduction and validation requirements and [SECURITY.md](SECURITY.md) for responsible reporting. Original project software is licensed under the [MIT License](LICENSE). Third-party material and market data are excluded; see [THIRD_PARTY.md](THIRD_PARTY.md).
