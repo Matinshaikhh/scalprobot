@@ -178,4 +178,4 @@ configuration on a demo account before committing real capital.
 
 ## Contributing and security
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for reproduction and validation requirements and [SECURITY.md](SECURITY.md) for responsible reporting. The repository-wide license is pending maintainer confirmation; public visibility alone does not confer an open-source license.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for reproduction and validation requirements and [SECURITY.md](SECURITY.md) for responsible reporting. Original project software is licensed under the [MIT License](LICENSE). Third-party material and market data are excluded; see [THIRD_PARTY.md](THIRD_PARTY.md).
