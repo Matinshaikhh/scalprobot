@@ -22,4 +22,4 @@ Risk, sizing and execution changes require particular care: test broker constrai
 
 ## Contributions and licensing
 
-Only propose material you have the right to contribute. Repository-wide licensing is pending maintainer confirmation; a public repository alone does not establish an open-source license.
+Only propose material you have the right to contribute. Original project software is licensed under the [MIT License](LICENSE). See [THIRD_PARTY.md](THIRD_PARTY.md) for third-party exclusions. Do not contribute material you cannot lawfully license.
